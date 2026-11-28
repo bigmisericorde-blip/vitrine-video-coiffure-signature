@@ -49,4 +49,4 @@ Le schéma restaurant verrouille des valeurs et un montage qui entrent en confli
 
 ## Accès
 
-Les quatre ZIP et quatre démonstrations finales ont été partagés en lecture par lien, sans indexation. Les pages Drive ont répondu sans session ; les liens directs GitHub ont répondu en HTTP 206 avec début ZIP `PK` sur une requête anonyme de 1024 octets. Ce contrôle prouve l'accès et le début du flux, pas une nouvelle vérification intégrale par téléchargement anonyme. Les ZIP locaux complets ont été contrôlés précédemment et utilisés pour les quatre exports. Les dossiers historiques n'ont pas été ouverts au public en bloc.
+Les quatre ZIP et quatre démonstrations finales ont été partagés en lecture par lien, sans indexation. Les pages Drive ont répondu sans session. Les quatre liens directs GitHub ont été téléchargés intégralement sans authentification : HTTP 200 et empreintes SHA-256 identiques aux quatre ZIP locaux. Les ZIP locaux ont été contrôlés précédemment et utilisés pour les quatre exports. Les dossiers historiques n'ont pas été ouverts au public en bloc.
