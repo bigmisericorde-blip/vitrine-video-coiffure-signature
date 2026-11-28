@@ -1,0 +1,67 @@
+{
+  "schema": "vv.beaute.t4.plan/1",
+  "template_id": "BEAUTE-T4",
+  "fps": 30,
+  "timebase_reference_frames": 900,
+  "scenes": [
+    {
+      "id": "S1",
+      "reference_debut": 0,
+      "reference_longueur": 152
+    },
+    {
+      "id": "S2",
+      "reference_debut": 152,
+      "reference_longueur": 369
+    },
+    {
+      "id": "S3",
+      "reference_debut": 521,
+      "reference_longueur": 206
+    },
+    {
+      "id": "S4",
+      "reference_debut": 727,
+      "reference_longueur": 173
+    }
+  ],
+  "textes": {
+    "ouverture": {
+      "champ": "service",
+      "debut": 30,
+      "fin": 130,
+      "fondu": 10
+    },
+    "public": {
+      "champ": "geste",
+      "debut": 200,
+      "fin": 320,
+      "fondu": 10
+    },
+    "prestation": {
+      "champ": "service",
+      "debut": 336,
+      "fin": 413,
+      "fondu": 12
+    },
+    "detail": {
+      "champ": "detail",
+      "debut": 538,
+      "fin": 596,
+      "fondu": 10
+    },
+    "signature": {
+      "champs": [
+        "nom",
+        "lieu",
+        "prix",
+        "telephone",
+        "cible"
+      ],
+      "action_champ": "action",
+      "debut": 755,
+      "fondu": 20
+    }
+  },
+  "note": "Les temps de référence sont adaptés proportionnellement à chaque prise validée ; les sources sont lues à vitesse 1x. Les confirmations sont contrôlées par la fiche avant transfert au moteur."
+}

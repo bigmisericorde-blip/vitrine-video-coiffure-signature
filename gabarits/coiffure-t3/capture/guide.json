@@ -1,0 +1,152 @@
+{
+  "template_id": "COIFFURE-T3",
+  "version": "1.0.0",
+  "description": "Liaison active du parcours guidé : la fiche fournit les contextes, chaque écran vise un slot, les prises acceptées vont au plan et au moteur.",
+  "sources": {
+    "questions": "formulaire/questions.json",
+    "scenes": "config.json#/contrat/prises",
+    "plan": "plan-t3-candidat.json",
+    "calcul": "plan-durees-candidat.mjs",
+    "moteur": "render.worker.mjs"
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "context_field": "service",
+      "context_fallback": "service",
+      "context_prefix": "",
+      "capture_slot": "S1"
+    },
+    {
+      "id": "S2",
+      "context_field": "outil",
+      "context_fallback": "service",
+      "context_prefix": "Tu utilises : ",
+      "capture_slot": "S2"
+    },
+    {
+      "id": "S3",
+      "context_field": "service",
+      "context_fallback": "service",
+      "context_prefix": "",
+      "capture_slot": "S3"
+    },
+    {
+      "id": "S4",
+      "context_field": "service",
+      "context_fallback": "service",
+      "context_prefix": "",
+      "capture_slot": "S4"
+    }
+  ],
+  "screens": [
+    {
+      "ordinal": 1,
+      "id": "S1_A_GUIDE",
+      "scene": "S1",
+      "state": "A_GUIDE",
+      "capture_slot": "S1",
+      "next_screen": "S1_B_ENREGISTREMENT_OU_LECTURE_IMPORT",
+      "retake_screen": null
+    },
+    {
+      "ordinal": 2,
+      "id": "S1_B_ENREGISTREMENT_OU_LECTURE_IMPORT",
+      "scene": "S1",
+      "state": "B_ENREGISTREMENT_OU_LECTURE_IMPORT",
+      "capture_slot": "S1",
+      "next_screen": "S1_C_RELECTURE",
+      "retake_screen": null
+    },
+    {
+      "ordinal": 3,
+      "id": "S1_C_RELECTURE",
+      "scene": "S1",
+      "state": "C_RELECTURE",
+      "capture_slot": "S1",
+      "next_screen": "S2_A_GUIDE",
+      "retake_screen": "S1_A_GUIDE"
+    },
+    {
+      "ordinal": 4,
+      "id": "S2_A_GUIDE",
+      "scene": "S2",
+      "state": "A_GUIDE",
+      "capture_slot": "S2",
+      "next_screen": "S2_B_ENREGISTREMENT_OU_LECTURE_IMPORT",
+      "retake_screen": null
+    },
+    {
+      "ordinal": 5,
+      "id": "S2_B_ENREGISTREMENT_OU_LECTURE_IMPORT",
+      "scene": "S2",
+      "state": "B_ENREGISTREMENT_OU_LECTURE_IMPORT",
+      "capture_slot": "S2",
+      "next_screen": "S2_C_RELECTURE",
+      "retake_screen": null
+    },
+    {
+      "ordinal": 6,
+      "id": "S2_C_RELECTURE",
+      "scene": "S2",
+      "state": "C_RELECTURE",
+      "capture_slot": "S2",
+      "next_screen": "S3_A_GUIDE",
+      "retake_screen": "S2_A_GUIDE"
+    },
+    {
+      "ordinal": 7,
+      "id": "S3_A_GUIDE",
+      "scene": "S3",
+      "state": "A_GUIDE",
+      "capture_slot": "S3",
+      "next_screen": "S3_B_ENREGISTREMENT_OU_LECTURE_IMPORT",
+      "retake_screen": null
+    },
+    {
+      "ordinal": 8,
+      "id": "S3_B_ENREGISTREMENT_OU_LECTURE_IMPORT",
+      "scene": "S3",
+      "state": "B_ENREGISTREMENT_OU_LECTURE_IMPORT",
+      "capture_slot": "S3",
+      "next_screen": "S3_C_RELECTURE",
+      "retake_screen": null
+    },
+    {
+      "ordinal": 9,
+      "id": "S3_C_RELECTURE",
+      "scene": "S3",
+      "state": "C_RELECTURE",
+      "capture_slot": "S3",
+      "next_screen": "S4_A_GUIDE",
+      "retake_screen": "S3_A_GUIDE"
+    },
+    {
+      "ordinal": 10,
+      "id": "S4_A_GUIDE",
+      "scene": "S4",
+      "state": "A_GUIDE",
+      "capture_slot": "S4",
+      "next_screen": "S4_B_ENREGISTREMENT_OU_LECTURE_IMPORT",
+      "retake_screen": null
+    },
+    {
+      "ordinal": 11,
+      "id": "S4_B_ENREGISTREMENT_OU_LECTURE_IMPORT",
+      "scene": "S4",
+      "state": "B_ENREGISTREMENT_OU_LECTURE_IMPORT",
+      "capture_slot": "S4",
+      "next_screen": "S4_C_RELECTURE",
+      "retake_screen": null
+    },
+    {
+      "ordinal": 12,
+      "id": "S4_C_RELECTURE",
+      "scene": "S4",
+      "state": "C_RELECTURE",
+      "capture_slot": "S4",
+      "next_screen": "EXPORT",
+      "retake_screen": "S4_A_GUIDE"
+    }
+  ]
+}

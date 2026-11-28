@@ -10,7 +10,8 @@
     "montage": "../plan-t3-candidat.json",
     "moteur": "../render.worker.mjs",
     "audio": "../audio-mix-candidat.mjs",
-    "plan_calcul": "../plan-durees-candidat.mjs"
+    "plan_calcul": "../plan-durees-candidat.mjs",
+    "guide_ecrans": "../capture/guide.json"
   },
   "capture": {
     "nombre_scenes": 4,

@@ -1,3 +1,5 @@
+> **Rectification après la demande de reprise de la logique du partenaire :** cet audit décrivait la situation avant les corrections de liaison. T3 dispose maintenant d’un guide JSON des 12 états utilisé par le parcours ; T4 dispose d’un plan JSON chargé par son moteur. Voir [LIAISONS-QUESTIONS-12-ECRANS-MONTAGE.md](LIAISONS-QUESTIONS-12-ECRANS-MONTAGE.md) pour la situation actuelle. Le rejet du schéma restaurant ne signifie pas que la logique de liaison ne pouvait pas être reprise pour la beauté.
+
 # Audit complémentaire — liaison au projet du partenaire et musiques
 
 ## Conclusion importante

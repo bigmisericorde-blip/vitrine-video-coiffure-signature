@@ -3,7 +3,7 @@
   "schema_version": "1.0.0",
   "template_id": "BEAUTE-T4",
   "status": "description_technique_t4",
-  "usage": "Description des capacités du navigateur T4 : ce document n’est pas un protocole implémenté par le moteur de l’ami. Le navigateur consomme config.json et les JSON de questions et du guide ; il ne consomme pas ce document. Les screen_id sont des identifiants documentaires, pas des routes ni identifiants DOM.",
+  "usage": "Description technique du T4 navigateur : ce document reste descriptif. Le programme consomme config.json, formulaire/questions.json, capture/guide.json et plan-montage.json ; les 12 écrans du guide gouvernent la navigation. Les identifiants de ce handoff décrivent ces états, pas des identifiants DOM.",
   "implementation_handoff": {
     "contract_type": "description_runtime_t4",
     "runtime_order": [
@@ -123,10 +123,18 @@
         "prix",
         "action"
       ],
-      "guidance_only": [
-        "geste"
-      ],
+      "guidance_only": [],
       "consent_fields": [
+        "telephone",
+        "prix",
+        "action"
+      ],
+      "shown_in_video": [
+        "nom",
+        "service",
+        "geste",
+        "detail",
+        "lieu",
         "telephone",
         "prix",
         "action"
@@ -142,12 +150,14 @@
         "prises_selectionnees",
         "separee"
       ],
-      "output": "MP4 téléchargeable dans le navigateur"
+      "output": "MP4 téléchargeable dans le navigateur",
+      "plan_montage": "plan-montage.json"
     },
     "documents_runtime": {
       "questions": "formulaire/questions.json",
       "guide": "capture/guide.json",
-      "controle": "contrats-t4.js"
+      "controle": "contrats-t4.js",
+      "plan": "plan-montage.json"
     }
   },
   "media_ingest_contract": {
